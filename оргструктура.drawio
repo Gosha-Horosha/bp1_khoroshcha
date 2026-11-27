@@ -1,0 +1,87 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="orgstruct" name="Оргструктура «Тонус»">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <mxCell id="dir" value="Директор сети (1)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="600" y="40" width="200" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="comdir" value="Коммерческий&#10;директор (1)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="120" y="160" width="160" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="upr" value="Управляющий&#10;клубом (3)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=12;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="400" y="160" width="150" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="rts" value="Руководитель&#10;тренерской службы (1)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="620" y="160" width="170" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="gb" value="Главный&#10;бухгалтер (1)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="870" y="160" width="150" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="hoz" value="Начальник&#10;хозслужбы (1)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="1110" y="160" width="150" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="rop" value="Руководитель&#10;отдела продаж (1)" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11" vertex="1" parent="1">
+          <mxGeometry x="40" y="280" width="150" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="mark" value="Специалист&#10;по маркетингу (2)" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11" vertex="1" parent="1">
+          <mxGeometry x="220" y="280" width="150" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="mks" value="Менеджер клиентского&#10;сервиса (2)" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11" vertex="1" parent="1">
+          <mxGeometry x="400" y="280" width="160" height="45" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="mp" value="Менеджер по&#10;продажам (5)" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11" vertex="1" parent="1">
+          <mxGeometry x="40" y="400" width="150" height="45" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="pt" value="Персональный&#10;тренер (11)" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11" vertex="1" parent="1">
+          <mxGeometry x="590" y="280" width="150" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="mgp" value="Менеджер групповых&#10;программ (1)" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11" vertex="1" parent="1">
+          <mxGeometry x="780" y="280" width="160" height="45" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="adm" value="Администратор (9&#10;— по 3 на клуб)" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11" vertex="1" parent="1">
+          <mxGeometry x="320" y="400" width="160" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="dut" value="Дежурный тренер&#10;зала (7 — на 3 клуба)" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11" vertex="1" parent="1">
+          <mxGeometry x="520" y="400" width="160" height="45" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="buh" value="Бухгалтер (2)" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11" vertex="1" parent="1">
+          <mxGeometry x="880" y="280" width="140" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="hozr" value="Сотрудник хозслужбы&#10;(14)" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11" vertex="1" parent="1">
+          <mxGeometry x="1110" y="280" width="160" height="45" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;fontSize=10" edge="1" parent="1" source="dir" target="comdir"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;fontSize=10" edge="1" parent="1" source="dir" target="upr"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;fontSize=10" edge="1" parent="1" source="dir" target="rts"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;fontSize=10" edge="1" parent="1" source="dir" target="gb"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;fontSize=10" edge="1" parent="1" source="dir" target="hoz"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="e6" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;fontSize=10" edge="1" parent="1" source="comdir" target="rop"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e7" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;fontSize=10" edge="1" parent="1" source="comdir" target="mark"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e8" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;fontSize=10" edge="1" parent="1" source="comdir" target="mks"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="e9" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;fontSize=10" edge="1" parent="1" source="rop" target="mp"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="e10" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;fontSize=10" edge="1" parent="1" source="rts" target="pt"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e11" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;fontSize=10" edge="1" parent="1" source="rts" target="mgp"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="e12" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;fontSize=10" edge="1" parent="1" source="upr" target="adm"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e13" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;fontSize=10" edge="1" parent="1" source="upr" target="dut"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="e14" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;fontSize=10" edge="1" parent="1" source="gb" target="buh"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e15" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;fontSize=10" edge="1" parent="1" source="hoz" target="hozr"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
