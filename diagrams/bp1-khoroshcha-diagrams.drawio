@@ -229,7 +229,8 @@
     <diagram name="4. Цепочка ценности (объекты и процессы)" id="vc-objects-1">
         <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
             <root>
-                <mxCell id="vc0"/>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
                     <mxCell id="t0" value="Цепочка создания ценности ООО «Тонус»: передаваемые объекты (верхний ряд), основные процессы (средний ряд), исполнители (нижний ряд)" style="text;html=1;fontSize=14;fontStyle=1;align=left;" vertex="1" parent="1"><mxGeometry x="40" y="0" width="1200" height="30" as="geometry"/></mxCell>
                     <mxCell id="o1" value="Потребности клиента: прийти в форму, снять стресс [М1]" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontStyle=0;" vertex="1" parent="1"><mxGeometry x="40" y="40" width="200" height="50" as="geometry"/></mxCell>
                     <mxCell id="o2" value="Заявка (лид), запись на экскурсию" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontStyle=0;" vertex="1" parent="1"><mxGeometry x="280" y="40" width="200" height="50" as="geometry"/></mxCell>
@@ -267,7 +268,8 @@
     <diagram name="5. Сквозные процессы и подразделения" id="vc-cross-1">
         <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
             <root>
-                <mxCell id="cp0"/>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
                     <mxCell id="w0" value="Сквозные процессы №1–4 против подразделений «Тонуса»: каждый процесс проходит через все вертикали [М2_1], сквозного владельца нет" style="text;html=1;fontSize=14;fontStyle=1;align=left;" vertex="1" parent="1"><mxGeometry x="40" y="0" width="1000" height="30" as="geometry"/></mxCell>
                     <mxCell id="mg" value="Управления: №11 линейка и цены · №12 регламент [М4_2] · №13 показатели [М4_3] — задают правила всем вертикалям" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fontStyle=1;fillColor=#FFE6CC;strokeColor=#D79B00;" vertex="1" parent="1"><mxGeometry x="40" y="40" width="1030" height="50" as="geometry"/></mxCell>
                     <mxCell id="c0" value="Сквозной процесс ↓ · Вертикаль →" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;fontStyle=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;" vertex="1" parent="1"><mxGeometry x="40" y="100" width="200" height="30" as="geometry"/></mxCell>
