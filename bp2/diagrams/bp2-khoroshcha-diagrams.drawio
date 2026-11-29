@@ -39,7 +39,7 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=10;" value="ЗоЗПП: возврат за неиспользованный период [з-н]" vertex="1">
+        <mxCell id="c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=10;" value="Защита прав потребителей: возврат за неиспользованный период" vertex="1">
           <mxGeometry height="60" width="200" x="700" y="120" as="geometry" />
         </mxCell>
         <mxCell id="ce2" edge="1" parent="1" source="c2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" target="a0" value="управление">
@@ -255,7 +255,7 @@
         <mxCell id="lhПОД" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;fontStyle=1;fillColor=#E6E6E6;strokeColor=#999999;" value="ПОДДЕРЖИВАЮЩИЕ МЕХАНИЗМЫ" vertex="1">
           <mxGeometry height="60" width="220" x="40" y="500" as="geometry" />
         </mxCell>
-        <mxCell id="lcПОД" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;align=left;verticalAlign=top;fillColor=#FFFFFF;strokeColor=#999999;" value="Инструкции: регламент [М4_2] · ИТ: система, приложение, турникет [М1] · персонал [М2_1] · политики: заморозка/возврат, ЗоЗПП · риски: нагрузка 70 % вечером [М1], расписание — раз в сутки [М1]" vertex="1">
+        <mxCell id="lcПОД" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;align=left;verticalAlign=top;fillColor=#FFFFFF;strokeColor=#999999;" value="Инструкции: регламент [М4_2] · ИТ: система, приложение, турникет [М1] · персонал [М2_1] · политики: заморозка/возврат, защита прав потребителей · риски: нагрузка 70 % вечером [М1], расписание — раз в сутки [М1]" vertex="1">
           <mxGeometry height="60" width="820" x="280" y="500" as="geometry" />
         </mxCell>
         <mxCell id="lhОГР" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;fontStyle=1;fillColor=#E6E6E6;strokeColor=#999999;" value="ОГРАНИЧЕНИЯ (бизнес-правила)" vertex="1">
