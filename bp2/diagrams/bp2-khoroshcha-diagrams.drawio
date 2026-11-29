@@ -1,5 +1,276 @@
-<mxfile host="app.diagrams.net" modified="2026-11-27T00:00:00.000Z" agent="bp2" version="24.0.0">
-<diagram id="bp2-p1" name="1 IDEF0 контекстная"><mxGraphModel dx="1200" dy="800" grid="1" gridSize="10"><root><mxCell id="0"/><mxCell id="1" parent="0"/><mxCell id="t" value="Контекстная диаграмма IDEF0: A0 «Обслуживание клиента по абонементу»" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="40" y="10" width="900" height="30" as="geometry"/></mxCell><mxCell id="a0" value="A0 Обслуживание клиента по абонементу (ООО «Тонус»)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#1F6FD1;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="400" y="300" width="240" height="120" as="geometry"/></mxCell><mxCell id="i0" value="Обращение клиента: визит или заявка с сайта [М1]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#999999;fontSize=10;" vertex="1" parent="1"><mxGeometry x="40" y="260" width="200" height="60" as="geometry"/></mxCell><mxCell id="ie0" value="вход" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="i0" target="a0"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell><mxCell id="i1" value="Оплата клиента" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#999999;fontSize=10;" vertex="1" parent="1"><mxGeometry x="40" y="330" width="200" height="60" as="geometry"/></mxCell><mxCell id="ie1" value="вход" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="i1" target="a0"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell><mxCell id="i2" value="Заявление на возврат / заморозку [М4_2_п. 3.3]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#999999;fontSize=10;" vertex="1" parent="1"><mxGeometry x="40" y="400" width="200" height="60" as="geometry"/></mxCell><mxCell id="ie2" value="вход" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="i2" target="a0"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell><mxCell id="c0" value="Регламент обслуживания [М4_2]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=10;" vertex="1" parent="1"><mxGeometry x="260" y="120" width="200" height="60" as="geometry"/></mxCell><mxCell id="ce0" value="управление" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c0" target="a0"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell><mxCell id="c1" value="Цены и акции (комм. директор) [М2_4]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=10;" vertex="1" parent="1"><mxGeometry x="480" y="120" width="200" height="60" as="geometry"/></mxCell><mxCell id="ce1" value="управление" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c1" target="a0"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell><mxCell id="c2" value="ЗоЗПП: возврат за неиспользованный период [з-н]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=10;" vertex="1" parent="1"><mxGeometry x="700" y="120" width="200" height="60" as="geometry"/></mxCell><mxCell id="ce2" value="управление" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c2" target="a0"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell><mxCell id="o0" value="Действующий абонемент, карточка клиента [М4_1]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=10;" vertex="1" parent="1"><mxGeometry x="800" y="260" width="200" height="60" as="geometry"/></mxCell><mxCell id="oe0" value="выход" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="a0" target="o0"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell><mxCell id="o1" value="Проведённые тренировки, результат клиента" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=10;" vertex="1" parent="1"><mxGeometry x="800" y="330" width="200" height="60" as="geometry"/></mxCell><mxCell id="oe1" value="выход" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="a0" target="o1"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell><mxCell id="o2" value="Продление / возврат / истечение [М4_2_п. 3.3–3.4]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=10;" vertex="1" parent="1"><mxGeometry x="800" y="400" width="200" height="60" as="geometry"/></mxCell><mxCell id="oe2" value="выход" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="a0" target="o2"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell><mxCell id="m0" value="Администратор, отдел продаж [М2_1]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#999999;fontSize=10;dashed=1;" vertex="1" parent="1"><mxGeometry x="260" y="500" width="200" height="60" as="geometry"/></mxCell><mxCell id="me0" value="механизм" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="m0" target="a0"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell><mxCell id="m1" value="Тренеры [М2_1]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#999999;fontSize=10;dashed=1;" vertex="1" parent="1"><mxGeometry x="480" y="500" width="200" height="60" as="geometry"/></mxCell><mxCell id="me1" value="механизм" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="m1" target="a0"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell><mxCell id="m2" value="Клубная система, приложение, турникет [М1; М4_1]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#999999;fontSize=10;dashed=1;" vertex="1" parent="1"><mxGeometry x="700" y="500" width="200" height="60" as="geometry"/></mxCell><mxCell id="me2" value="механизм" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="m2" target="a0"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell></root></mxGraphModel></diagram>
-<diagram id="bp2-p2" name="2 IDEF0 декомпозиция"><mxGraphModel dx="1400" dy="800" grid="1" gridSize="10"><root><mxCell id="0"/><mxCell id="1" parent="0"/><mxCell id="t" value="Декомпозиция A0: A1–A5 (правило ICOM сохраняется: вход слева, управление сверху, выход справа, механизм снизу)" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="40" y="10" width="1200" height="30" as="geometry"/></mxCell><mxCell id="a1" value="A1 Принять обращение и провести экскурсию" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#1F6FD1;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="60" y="280" width="180" height="100" as="geometry"/></mxCell><mxCell id="a2" value="A2 Оформить абонемент и принять оплату" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#1F6FD1;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="300" y="280" width="180" height="100" as="geometry"/></mxCell><mxCell id="a3" value="A3 Записать на занятие" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#1F6FD1;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="540" y="280" width="180" height="100" as="geometry"/></mxCell><mxCell id="a4" value="A4 Провести занятие и учесть посещение" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#1F6FD1;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="780" y="280" width="180" height="100" as="geometry"/></mxCell><mxCell id="a5" value="A5 Уведомить об окончании и оформить решение" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#1F6FD1;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="1020" y="280" width="180" height="100" as="geometry"/></mxCell><mxCell id="in" value="Обращение клиента [М1]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#999999;fontSize=10;" vertex="1" parent="1"><mxGeometry x="60" y="200" width="160" height="50" as="geometry"/></mxCell><mxCell id="e_in" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="in" target="a1"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell><mxCell id="ec0" value="обращение обработано" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="a1" target="a2"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell><mxCell id="ec1" value="действующий абонемент [М4_1]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="a2" target="a3"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell><mxCell id="ec2" value="запись на занятие [М4_2_п. 3.5]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="a3" target="a4"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell><mxCell id="ec3" value="посещения и неявки" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="a4" target="a5"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell><mxCell id="o0" value="Продление / возврат / истечение" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=10;" vertex="1" parent="1"><mxGeometry x="1240" y="250" width="160" height="60" as="geometry"/></mxCell><mxCell id="eo0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="a5" target="o0"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell><mxCell id="o1" value="Карточка клиента в системе [М4_1]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=10;" vertex="1" parent="1"><mxGeometry x="1240" y="330" width="160" height="60" as="geometry"/></mxCell><mxCell id="eo1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="a5" target="o1"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell><mxCell id="c0" value="Регламент [М4_2]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=10;" vertex="1" parent="1"><mxGeometry x="380" y="160" width="220" height="40" as="geometry"/></mxCell><mxCell id="c1" value="Расписание групповых [М4_2_п. 3.7]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=10;" vertex="1" parent="1"><mxGeometry x="680" y="160" width="220" height="40" as="geometry"/></mxCell><mxCell id="c2" value="Уведомление за 2 недели [М1]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=10;" vertex="1" parent="1"><mxGeometry x="980" y="160" width="220" height="40" as="geometry"/></mxCell><mxCell id="e_c0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c0" target="a2"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell><mxCell id="e_c1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c1" target="a3"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell><mxCell id="e_c2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c2" target="a5"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell><mxCell id="m0" value="Администратор [М2_1]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#999999;fontSize=10;dashed=1;" vertex="1" parent="1"><mxGeometry x="200" y="440" width="240" height="50" as="geometry"/></mxCell><mxCell id="em0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="m0" target="a1"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell><mxCell id="m1" value="Тренеры [М2_1]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#999999;fontSize=10;dashed=1;" vertex="1" parent="1"><mxGeometry x="580" y="440" width="240" height="50" as="geometry"/></mxCell><mxCell id="em1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="m1" target="a4"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell><mxCell id="m2" value="Клубная система и приложение [М1]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#999999;fontSize=10;dashed=1;" vertex="1" parent="1"><mxGeometry x="960" y="440" width="240" height="50" as="geometry"/></mxCell><mxCell id="em2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="m2" target="a3"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell><mxCell id="note" value="Петля продления: выход A5 «продлённый абонемент» возвращается на вход A3 (запись) — клиент продолжает пользоваться клубом." style="text;html=1;fontSize=11;fontColor=#666666;align=left;" vertex="1" parent="1"><mxGeometry x="60" y="530" width="700" height="50" as="geometry"/></mxCell></root></mxGraphModel></diagram>
-<diagram id="bp2-p3" name="3 Рамочная Шарпа"><mxGraphModel dx="1400" dy="900" grid="1" gridSize="10"><root><mxCell id="0"/><mxCell id="1" parent="0"/><mxCell id="t" value="Рамочная диаграмма Шарпа: «Обслуживание клиента по абонементу» — один процесс на одной странице" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="40" y="10" width="1100" height="30" as="geometry"/></mxCell><mxCell id="col1h" value="ТРИГГЕРЫ" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;fontStyle=1;fillColor=#E6E6E6;strokeColor=#999999;" vertex="1" parent="1"><mxGeometry x="40" y="60" width="220" height="30" as="geometry"/></mxCell><mxCell id="col2h" value="ДЕЙСТВИЯ И ВАРИАЦИИ" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;fontStyle=1;fillColor=#E6E6E6;strokeColor=#999999;" vertex="1" parent="1"><mxGeometry x="280" y="60" width="520" height="30" as="geometry"/></mxCell><mxCell id="col3h" value="РЕЗУЛЬТАТЫ" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;fontStyle=1;fillColor=#E6E6E6;strokeColor=#999999;" vertex="1" parent="1"><mxGeometry x="820" y="60" width="280" height="30" as="geometry"/></mxCell><mxCell id="trg" value="Обращение клиента: визит в клуб или заявка на сайте [М1]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#999999;fontSize=10;" vertex="1" parent="1"><mxGeometry x="40" y="100" width="220" height="120" as="geometry"/></mxCell><mxCell id="act" value="О1 Экскурсия и презентация тарифов [М1]&amp;#10;О2 Договор, абонемент (290/460/920 ₽), оплата, карта [М1]&amp;#10;О3 Запись: приложение или стойка, за 7 дней [М4_2_п. 3.5] — вариация: мест нет вечером [М3_2]&amp;#10;О4 Посещение: турникет фиксирует проход [М4_1]; вариации: заморозка [М4_2_п. 3.1], неявка [М5_2]&amp;#10;О5 Уведомление за 2 недели [М1]; вариации: продление / возврат [М4_2_п. 3.3] / истечение" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;align=left;verticalAlign=top;fillColor=#DAE8FC;strokeColor=#1F6FD1;" vertex="1" parent="1"><mxGeometry x="280" y="100" width="520" height="120" as="geometry"/></mxCell><mxCell id="res" value="— действующий абонемент&amp;#10;— проведённые тренировки&amp;#10;— карточка клиента [М4_1] (новое)&amp;#10;— продление / возврат / истечение" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=10;" vertex="1" parent="1"><mxGeometry x="820" y="100" width="280" height="120" as="geometry"/></mxCell><mxCell id="f1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="trg" target="act"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell><mxCell id="f2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="act" target="res"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell><mxCell id="loop" value="продление → снова запись (О3)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="res" target="act"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="1200" y="160"/><mxPoint x="1200" y="230"/></Array></mxGeometry></mxCell><mxCell id="lhПРО" value="ПРОБЛЕМЫ / РИСКИ" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;fontStyle=1;fillColor=#E6E6E6;strokeColor=#999999;" vertex="1" parent="1"><mxGeometry x="40" y="260" width="220" height="60" as="geometry"/></mxCell><mxCell id="lcПРО" value="Вечерние занятия разбираются за 3 дня, утром залы пустые [М3_2; М5_1] · Правила заморозки решает администратор на месте — «своя версия» [М5_1] · Неявки ~20 % на персональных, отметки разнобой [М5_2] · Продления падают: 65 % [М3_1]" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;align=left;verticalAlign=top;fillColor=#FFFFFF;strokeColor=#999999;" vertex="1" parent="1"><mxGeometry x="280" y="260" width="820" height="60" as="geometry"/></mxCell><mxCell id="lhЦЕЛ" value="ЦЕЛИ" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;fontStyle=1;fillColor=#E6E6E6;strokeColor=#999999;" vertex="1" parent="1"><mxGeometry x="40" y="340" width="220" height="60" as="geometry"/></mxCell><mxCell id="lcЦЕЛ" value="Клиент получает результат тренировок и остаётся с клубом (продление — следствие удовлетворённости) · Клиенту понятны правила (заморозка, возврат)" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;align=left;verticalAlign=top;fillColor=#FFFFFF;strokeColor=#999999;" vertex="1" parent="1"><mxGeometry x="280" y="340" width="820" height="60" as="geometry"/></mxCell><mxCell id="lhУЧА" value="УЧАСТНИКИ" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;fontStyle=1;fillColor=#E6E6E6;strokeColor=#999999;" vertex="1" parent="1"><mxGeometry x="40" y="420" width="220" height="60" as="geometry"/></mxCell><mxCell id="lcУЧА" value="Клиент · администратор (экскурсия, договор, запись, заморозка) [М2_1] · тренеры [М2_1] · отдел продаж (заявки, обзвон непродливших) [М3_1] · бухгалтерия (возврат) [М4_2_п. 3.4] · менеджер групповых программ (расписание) [М2_2]" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;align=left;verticalAlign=top;fillColor=#FFFFFF;strokeColor=#999999;" vertex="1" parent="1"><mxGeometry x="280" y="420" width="820" height="60" as="geometry"/></mxCell><mxCell id="lhПОД" value="ПОДДЕРЖИВАЮЩИЕ МЕХАНИЗМЫ" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;fontStyle=1;fillColor=#E6E6E6;strokeColor=#999999;" vertex="1" parent="1"><mxGeometry x="40" y="500" width="220" height="60" as="geometry"/></mxCell><mxCell id="lcПОД" value="Схема и инструкции: регламент обслуживания [М4_2], шаблон карточки [М4_1] · ИТ: клубная система, приложение, турникет [М1] · Персонал: администратор, тренеры, отдел продаж [М2_1] · Политики: правила заморозки/возврата [М4_2_п. 3.1–3.3], ЗоЗПП · Факторы успеха/риски: неравномерная нагрузка 70 % вечером [М1], доведение регламента до стойки, актуальность расписания (выгрузка раз в сутки) [М1]" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;align=left;verticalAlign=top;fillColor=#FFFFFF;strokeColor=#999999;" vertex="1" parent="1"><mxGeometry x="280" y="500" width="820" height="60" as="geometry"/></mxCell><mxCell id="lhОГР" value="ОГРАНИЧЕНИЯ (бизнес-правила)" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;fontStyle=1;fillColor=#E6E6E6;strokeColor=#999999;" vertex="1" parent="1"><mxGeometry x="40" y="580" width="220" height="60" as="geometry"/></mxCell><mxCell id="lcОГР" value="Запись за 7 дней, отмена за 2 ч (групповые) / 4 ч (персональные) [М4_2_п. 3.5–3.6] · заморозка задним числом не оформляется [М4_2_п. 3.2] · расчёт возврата — до 10 рабочих дней [М4_2_п. 3.4] · расписание месяца неизменно, утверждается до 25-го [М4_2_п. 3.7]" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;align=left;verticalAlign=top;fillColor=#FFFFFF;strokeColor=#999999;" vertex="1" parent="1"><mxGeometry x="280" y="580" width="820" height="60" as="geometry"/></mxCell><mxCell id="lhМЕТ" value="МЕТРИКИ" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;fontStyle=1;fillColor=#E6E6E6;strokeColor=#999999;" vertex="1" parent="1"><mxGeometry x="40" y="660" width="220" height="60" as="geometry"/></mxCell><mxCell id="lcМЕТ" value="Продления ≥ 70 % [М4_3] · посещаемость ≥ 1,8 раза в неделю [М4_3] · загрузка залов ≥ 75 % [М4_3] · возвраты ≤ 15 [М4_3]" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;align=left;verticalAlign=top;fillColor=#FFFFFF;strokeColor=#999999;" vertex="1" parent="1"><mxGeometry x="280" y="660" width="820" height="60" as="geometry"/></mxCell></root></mxGraphModel></diagram>
+<mxfile host="Electron" agent="bp2" pages="3">
+  <diagram id="bp2-p1" name="1 IDEF0 контекстная">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="a0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#1F6FD1;fontSize=12;fontStyle=1;" value="A0 Обслуживание клиента по абонементу (ООО «Тонус»)" vertex="1">
+          <mxGeometry height="120" width="240" x="400" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="i0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#999999;fontSize=10;" value="Обращение клиента: визит или заявка с сайта [М1]" vertex="1">
+          <mxGeometry height="60" width="200" x="40" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="ie0" edge="1" parent="1" source="i0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" target="a0" value="вход">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#999999;fontSize=10;" value="Оплата клиента" vertex="1">
+          <mxGeometry height="60" width="200" x="40" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="ie1" edge="1" parent="1" source="i1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" target="a0" value="вход">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#999999;fontSize=10;" value="Заявление на возврат / заморозку [М4_2_п. 3.3]" vertex="1">
+          <mxGeometry height="60" width="200" x="40" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="ie2" edge="1" parent="1" source="i2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" target="a0" value="вход">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=10;" value="Регламент обслуживания [М4_2]" vertex="1">
+          <mxGeometry height="60" width="200" x="260" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="ce0" edge="1" parent="1" source="c0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" target="a0" value="управление">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=10;" value="Цены и акции (комм. директор) [М2_4]" vertex="1">
+          <mxGeometry height="60" width="200" x="480" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="ce1" edge="1" parent="1" source="c1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" target="a0" value="управление">
+          <mxGeometry relative="1" x="-0.6667" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=10;" value="ЗоЗПП: возврат за неиспользованный период [з-н]" vertex="1">
+          <mxGeometry height="60" width="200" x="700" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="ce2" edge="1" parent="1" source="c2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" target="a0" value="управление">
+          <mxGeometry relative="1" x="-0.85" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="799.96" y="240" />
+              <mxPoint x="519.96" y="240" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="o0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=10;" value="Действующий абонемент, карточка клиента [М4_1]" vertex="1">
+          <mxGeometry height="60" width="200" x="800" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="oe0" edge="1" parent="1" source="a0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" target="o0" value="выход">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="o1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=10;" value="Проведённые тренировки, результат клиента" vertex="1">
+          <mxGeometry height="60" width="200" x="800" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="oe1" edge="1" parent="1" source="a0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" target="o1" value="выход">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="o2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=10;" value="Продление / возврат / истечение [М4_2_п. 3.3–3.4]" vertex="1">
+          <mxGeometry height="60" width="200" x="800" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="oe2" edge="1" parent="1" source="a0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" target="o2" value="выход">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#999999;fontSize=10;dashed=1;" value="Администратор, отдел продаж [М2_1]" vertex="1">
+          <mxGeometry height="60" width="200" x="260" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="me0" edge="1" parent="1" source="m0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" target="a0" value="механизм">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#999999;fontSize=10;dashed=1;" value="Тренеры [М2_1]" vertex="1">
+          <mxGeometry height="60" width="200" x="480" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="me1" edge="1" parent="1" source="m1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" target="a0" value="механизм">
+          <mxGeometry relative="1" x="-0.7143" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="580" y="460" />
+              <mxPoint x="520" y="460" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#999999;fontSize=10;dashed=1;" value="Клубная система, приложение, турникет [М1; М4_1]" vertex="1">
+          <mxGeometry height="60" width="200" x="700" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="me2" edge="1" parent="1" source="m2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" target="a0" value="механизм">
+          <mxGeometry relative="1" x="-0.2503" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="760" y="460" />
+              <mxPoint x="520" y="460" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="bp2-p2" name="2 IDEF0 декомпозиция">
+    <mxGraphModel dx="1400" dy="800" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t" value="Декомпозиция A0: A1–A5 (правило ICOM сохраняется: вход слева, управление сверху, выход справа, механизм снизу)" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="10" width="1200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" value="A1 Принять обращение и провести экскурсию" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#1F6FD1;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="280" width="180" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" value="A2 Оформить абонемент и принять оплату" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#1F6FD1;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="300" y="280" width="180" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" value="A3 Записать на занятие" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#1F6FD1;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="540" y="280" width="180" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="a4" value="A4 Провести занятие и учесть посещение" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#1F6FD1;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="780" y="280" width="180" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="a5" value="A5 Уведомить об окончании и оформить решение" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#1F6FD1;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="280" width="180" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="in" value="Обращение клиента [М1]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#999999;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="60" y="200" width="160" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="e_in" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="in" target="a1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ec0" value="обращение обработано" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="a1" target="a2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ec1" value="действующий абонемент [М4_1]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="a2" target="a3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ec2" value="запись на занятие [М4_2_п. 3.5]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="a3" target="a4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ec3" value="посещения и неявки" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="a4" target="a5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="o0" value="Продление / возврат / истечение" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="250" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="eo0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="a5" target="o0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="o1" value="Карточка клиента в системе [М4_1]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="330" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="eo1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="a5" target="o1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c0" value="Регламент [М4_2]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="380" y="160" width="220" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="c1" value="Расписание групповых [М4_2_п. 3.7]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="680" y="160" width="220" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" value="Уведомление за 2 недели [М1]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="980" y="160" width="220" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="e_c0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c0" target="a2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_c1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c1" target="a3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_c2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c2" target="a5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m0" value="Администратор [М2_1]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#999999;fontSize=10;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="440" width="240" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="em0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="m0" target="a1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m1" value="Тренеры [М2_1]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#999999;fontSize=10;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="580" y="440" width="240" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="em1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="m1" target="a4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m2" value="Клубная система и приложение [М1]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#999999;fontSize=10;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="960" y="440" width="240" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="em2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="m2" target="a3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note" value="Петля продления: выход A5 «продлённый абонемент» возвращается на вход A3 (запись) — клиент продолжает пользоваться клубом." style="text;html=1;fontSize=11;fontColor=#666666;align=left;" vertex="1" parent="1">
+          <mxGeometry x="60" y="530" width="700" height="50" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="bp2-p3" name="3 Рамочная Шарпа">
+    <mxGraphModel dx="1063" dy="1291" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="col1h" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;fontStyle=1;fillColor=#E6E6E6;strokeColor=#999999;" value="ТРИГГЕРЫ" vertex="1">
+          <mxGeometry height="30" width="220" x="40" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="col2h" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;fontStyle=1;fillColor=#E6E6E6;strokeColor=#999999;" value="ДЕЙСТВИЯ И ВАРИАЦИИ" vertex="1">
+          <mxGeometry height="30" width="520" x="280" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="col3h" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;fontStyle=1;fillColor=#E6E6E6;strokeColor=#999999;" value="РЕЗУЛЬТАТЫ" vertex="1">
+          <mxGeometry height="30" width="280" x="820" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="trg" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#999999;fontSize=10;" value="Обращение клиента: визит в клуб или заявка на сайте [М1]" vertex="1">
+          <mxGeometry height="120" width="220" x="40" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="act" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;align=left;verticalAlign=top;fillColor=#DAE8FC;strokeColor=#1F6FD1;" value="О1 Экскурсия и презентация тарифов [М1]&amp;#10;О2 Договор, абонемент (290/460/920 ₽), оплата, карта [М1]&amp;#10;О3 Запись: приложение или стойка, за 7 дней [М4_2_п. 3.5] — вариация: мест нет вечером [М3_2]&amp;#10;О4 Посещение: турникет фиксирует проход [М4_1]; вариации: заморозка [М4_2_п. 3.1], неявка [М5_2]&amp;#10;О5 Уведомление за 2 недели [М1]; вариации: продление / возврат [М4_2_п. 3.3] / истечение" vertex="1">
+          <mxGeometry height="120" width="520" x="280" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="res" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=10;" value="— действующий абонемент&amp;#10;— проведённые тренировки&amp;#10;— карточка клиента [М4_1] (новое)&amp;#10;— продление / возврат / истечение" vertex="1">
+          <mxGeometry height="120" width="280" x="820" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="f1" edge="1" parent="1" source="trg" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" target="act" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f2" edge="1" parent="1" source="act" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" target="res" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="loop" edge="1" parent="1" source="res" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" target="act" value="продление → снова запись (О3)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1200" y="160" />
+              <mxPoint x="1200" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lhПРО" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;fontStyle=1;fillColor=#E6E6E6;strokeColor=#999999;" value="ПРОБЛЕМЫ / РИСКИ" vertex="1">
+          <mxGeometry height="60" width="220" x="40" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="lcПРО" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;align=left;verticalAlign=top;fillColor=#FFFFFF;strokeColor=#999999;" value="Вечерние занятия разбираются за 3 дня, утром залы пустые [М3_2; М5_1] · Правила заморозки решает администратор на месте — «своя версия» [М5_1] · Неявки ~20 % на персональных, отметки разнобой [М5_2] · Продления падают: 65 % [М3_1]" vertex="1">
+          <mxGeometry height="60" width="820" x="280" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="lhЦЕЛ" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;fontStyle=1;fillColor=#E6E6E6;strokeColor=#999999;" value="ЦЕЛИ" vertex="1">
+          <mxGeometry height="60" width="220" x="40" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="lcЦЕЛ" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;align=left;verticalAlign=top;fillColor=#FFFFFF;strokeColor=#999999;" value="Клиент получает результат тренировок и остаётся с клубом (продление — следствие удовлетворённости) · Клиенту понятны правила (заморозка, возврат)" vertex="1">
+          <mxGeometry height="60" width="820" x="280" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="lhУЧА" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;fontStyle=1;fillColor=#E6E6E6;strokeColor=#999999;" value="УЧАСТНИКИ" vertex="1">
+          <mxGeometry height="60" width="220" x="40" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="lcУЧА" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;align=left;verticalAlign=top;fillColor=#FFFFFF;strokeColor=#999999;" value="Клиент · администратор (экскурсия, договор, запись, заморозка) [М2_1] · тренеры [М2_1] · отдел продаж (заявки, обзвон непродливших) [М3_1] · бухгалтерия (возврат) [М4_2_п. 3.4] · менеджер групповых программ (расписание) [М2_2]" vertex="1">
+          <mxGeometry height="60" width="820" x="280" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="lhПОД" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;fontStyle=1;fillColor=#E6E6E6;strokeColor=#999999;" value="ПОДДЕРЖИВАЮЩИЕ МЕХАНИЗМЫ" vertex="1">
+          <mxGeometry height="60" width="220" x="40" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="lcПОД" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;align=left;verticalAlign=top;fillColor=#FFFFFF;strokeColor=#999999;" value="Схема и инструкции: регламент обслуживания [М4_2], шаблон карточки [М4_1] · ИТ: клубная система, приложение, турникет [М1] · Персонал: администратор, тренеры, отдел продаж [М2_1] · Политики: правила заморозки/возврата [М4_2_п. 3.1–3.3], ЗоЗПП · Факторы успеха/риски: неравномерная нагрузка 70 % вечером [М1], доведение регламента до стойки, актуальность расписания (выгрузка раз в сутки) [М1]" vertex="1">
+          <mxGeometry height="60" width="820" x="280" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="lhОГР" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;fontStyle=1;fillColor=#E6E6E6;strokeColor=#999999;" value="ОГРАНИЧЕНИЯ (бизнес-правила)" vertex="1">
+          <mxGeometry height="60" width="220" x="40" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="lcОГР" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;align=left;verticalAlign=top;fillColor=#FFFFFF;strokeColor=#999999;" value="Запись за 7 дней, отмена за 2 ч (групповые) / 4 ч (персональные) [М4_2_п. 3.5–3.6] · заморозка задним числом не оформляется [М4_2_п. 3.2] · расчёт возврата — до 10 рабочих дней [М4_2_п. 3.4] · расписание месяца неизменно, утверждается до 25-го [М4_2_п. 3.7]" vertex="1">
+          <mxGeometry height="60" width="820" x="280" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="lhМЕТ" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;fontStyle=1;fillColor=#E6E6E6;strokeColor=#999999;" value="МЕТРИКИ" vertex="1">
+          <mxGeometry height="60" width="220" x="40" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="lcМЕТ" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;align=left;verticalAlign=top;fillColor=#FFFFFF;strokeColor=#999999;" value="Продления ≥ 70 % [М4_3] · посещаемость ≥ 1,8 раза в неделю [М4_3] · загрузка залов ≥ 75 % [М4_3] · возвраты ≤ 15 [М4_3]" vertex="1">
+          <mxGeometry height="60" width="820" x="280" y="660" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
 </mxfile>
