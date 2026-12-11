@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="Defs" targetNamespace="http://bpmn.io/schema/bpmn" exporter="bp3" exporterVersion="1">
+  <bpmn:collaboration id="Collab">
+    <bpmn:participant id="P_bank" name="Банк" processRef="Proc_bank" />
+  </bpmn:collaboration>
+  <bpmn:process id="Proc_bank" name="Банк" isExecutable="false">
+    <bpmn:subProcess id="ESP" name="Закрытие вклада" triggeredByEvent="true">
+      <bpmn:sequenceFlow id="ZE1" sourceRef="ES_s" targetRef="G_sum" />
+      <bpmn:sequenceFlow id="ZE2" sourceRef="G_sum" targetRef="T_sec" name="Больше миллиона" />
+      <bpmn:sequenceFlow id="ZE3" sourceRef="G_sum" targetRef="T_auto" name="Миллион или меньше" />
+      <bpmn:sequenceFlow id="ZE4" sourceRef="T_sec" targetRef="ES_e1" />
+      <bpmn:sequenceFlow id="ZE5" sourceRef="T_auto" targetRef="ES_e2" />
+      <bpmn:startEvent id="ES_s" name="Пришло сообщение «Запрос на закрытие»">
+        <bpmn:outgoing>ZE1</bpmn:outgoing>
+        <bpmn:messageEventDefinition id="ED_ES_s_message" />
+      </bpmn:startEvent>
+      <bpmn:exclusiveGateway id="G_sum" name="Сумма больше миллиона?">
+        <bpmn:incoming>ZE1</bpmn:incoming>
+        <bpmn:outgoing>ZE2</bpmn:outgoing>
+        <bpmn:outgoing>ZE3</bpmn:outgoing>
+      </bpmn:exclusiveGateway>
+      <bpmn:userTask id="T_sec" name="Ручное подтверждение службы безопасности">
+        <bpmn:incoming>ZE2</bpmn:incoming>
+        <bpmn:outgoing>ZE4</bpmn:outgoing>
+      </bpmn:userTask>
+      <bpmn:serviceTask id="T_auto" name="Автоматическая выплата">
+        <bpmn:incoming>ZE3</bpmn:incoming>
+        <bpmn:outgoing>ZE5</bpmn:outgoing>
+      </bpmn:serviceTask>
+      <bpmn:endEvent id="ES_e1" name="Выплата после проверки">
+        <bpmn:incoming>ZE4</bpmn:incoming>
+      </bpmn:endEvent>
+      <bpmn:endEvent id="ES_e2" name="Выплата автоматическая">
+        <bpmn:incoming>ZE5</bpmn:incoming>
+      </bpmn:endEvent>
+    </bpmn:subProcess>
+    <bpmn:startEvent id="S1" name="Вклад открыт">
+      <bpmn:outgoing>Z1</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:serviceTask id="T_loop" name="Начислить проценты (цикл)">
+      <bpmn:incoming>Z1</bpmn:incoming>
+      <bpmn:incoming>Z3</bpmn:incoming>
+      <bpmn:outgoing>Z2</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:exclusiveGateway id="G_loop" name="Продолжать начисление?">
+      <bpmn:incoming>Z2</bpmn:incoming>
+      <bpmn:outgoing>Z3</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:endEvent id="E_norm" name="Вклад закрыт">
+    </bpmn:endEvent>
+    <bpmn:sequenceFlow id="Z1" sourceRef="S1" targetRef="T_loop" />
+    <bpmn:sequenceFlow id="Z2" sourceRef="T_loop" targetRef="G_loop" />
+    <bpmn:sequenceFlow id="Z3" sourceRef="G_loop" targetRef="T_loop" name="Да, продолжать" />
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="D">
+    <bpmndi:BPMNPlane id="P" bpmnElement="Collab">
+      <bpmndi:BPMNShape id="S_P_bank" bpmnElement="P_bank" isHorizontal="true"><dc:Bounds x="150" y="80" width="1200" height="420" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_S1" bpmnElement="S1"><dc:Bounds x="200" y="250" width="36" height="36" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_T_loop" bpmnElement="T_loop"><dc:Bounds x="300" y="230" width="190" height="60" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_G_loop" bpmnElement="G_loop"><dc:Bounds x="540" y="235" width="50" height="50" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_E_norm" bpmnElement="E_norm"><dc:Bounds x="660" y="247" width="36" height="36" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_ESP" bpmnElement="ESP"><dc:Bounds x="640" y="120" width="620" height="150" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_ES_s" bpmnElement="ES_s"><dc:Bounds x="660" y="190" width="36" height="36" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_G_sum" bpmnElement="G_sum"><dc:Bounds x="730" y="190" width="50" height="50" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_T_sec" bpmnElement="T_sec"><dc:Bounds x="820" y="130" width="180" height="55" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_T_auto" bpmnElement="T_auto"><dc:Bounds x="820" y="200" width="180" height="55" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_ES_e1" bpmnElement="ES_e1"><dc:Bounds x="1040" y="142" width="36" height="36" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_ES_e2" bpmnElement="ES_e2"><dc:Bounds x="1040" y="212" width="36" height="36" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="D_Z1" bpmnElement="Z1"><di:waypoint x="218" y="268" /><di:waypoint x="395" y="260" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="D_Z2" bpmnElement="Z2"><di:waypoint x="395" y="260" /><di:waypoint x="565" y="260" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="D_Z3" bpmnElement="Z3"><di:waypoint x="565" y="260" /><di:waypoint x="395" y="260" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="D_ZE1" bpmnElement="ZE1"><di:waypoint x="678" y="208" /><di:waypoint x="755" y="215" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="D_ZE2" bpmnElement="ZE2"><di:waypoint x="755" y="215" /><di:waypoint x="910" y="157" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="D_ZE3" bpmnElement="ZE3"><di:waypoint x="755" y="215" /><di:waypoint x="910" y="227" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="D_ZE4" bpmnElement="ZE4"><di:waypoint x="910" y="157" /><di:waypoint x="1058" y="160" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="D_ZE5" bpmnElement="ZE5"><di:waypoint x="910" y="227" /><di:waypoint x="1058" y="230" /></bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>

@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="Defs" targetNamespace="http://bpmn.io/schema/bpmn" exporter="bp3" exporterVersion="1">
+  <bpmn:collaboration id="Collab">
+    <bpmn:participant id="P_tur" name="Система бронирования" processRef="Proc_tur" />
+    <bpmn:participant id="P_cl" name="Клиент" processRef="Proc_cl" />
+    <bpmn:messageFlow id="MF1" sourceRef="C_t" targetRef="S1" />
+    <bpmn:messageFlow id="MF2" sourceRef="C_p" targetRef="ES_s" />
+    <bpmn:messageFlow id="MF3" sourceRef="T_ver" targetRef="C_e" />
+  </bpmn:collaboration>
+  <bpmn:process id="Proc_tur" name="Система бронирования" isExecutable="false">
+    <bpmn:subProcess id="ESP" name="Смена паспортных данных" triggeredByEvent="true">
+      <bpmn:sequenceFlow id="EE1" sourceRef="ES_s" targetRef="ES_t" />
+      <bpmn:sequenceFlow id="EE2" sourceRef="ES_t" targetRef="ES_e" />
+      <bpmn:startEvent id="ES_s" name="Пришло сообщение «Смена паспортных данных»" isInterrupting="false">
+        <bpmn:outgoing>EE1</bpmn:outgoing>
+        <bpmn:messageEventDefinition id="ED_ES_s_message" />
+      </bpmn:startEvent>
+      <bpmn:userTask id="ES_t" name="Обновить данные бронирования">
+        <bpmn:incoming>EE1</bpmn:incoming>
+        <bpmn:outgoing>EE2</bpmn:outgoing>
+      </bpmn:userTask>
+      <bpmn:endEvent id="ES_e">
+        <bpmn:incoming>EE2</bpmn:incoming>
+      </bpmn:endEvent>
+    </bpmn:subProcess>
+    <bpmn:startEvent id="S1" name="Клиент бронирует тур">
+      <bpmn:outgoing>Y1</bpmn:outgoing>
+      <bpmn:messageEventDefinition id="ED_S1_message" />
+    </bpmn:startEvent>
+    <bpmn:userTask id="T_bil" name="Купить билет (10 минут на оплату)">
+      <bpmn:incoming>Y1</bpmn:incoming>
+      <bpmn:outgoing>Y2</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:boundaryEvent id="BE_t" name="10 минут истекли" attachedToRef="T_bil" cancelActivity="true">
+      <bpmn:outgoing>Y4</bpmn:outgoing>
+      <bpmn:timerEventDefinition id="ED_BE_t_timer" />
+    </bpmn:boundaryEvent>
+    <bpmn:endEvent id="E_ann" name="Бронь аннулирована">
+      <bpmn:incoming>Y4</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:serviceTask id="T_otel" name="Забронировать отель">
+      <bpmn:incoming>Y2</bpmn:incoming>
+      <bpmn:outgoing>Y3</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:boundaryEvent id="BE_err" name="Техническая ошибка бронирования" attachedToRef="T_otel" cancelActivity="true">
+      <bpmn:outgoing>Y5</bpmn:outgoing>
+      <bpmn:errorEventDefinition id="ED_BE_err_error" />
+    </bpmn:boundaryEvent>
+    <bpmn:intermediateThrowEvent id="C_thr" name="Компенсация: вернуть билет">
+      <bpmn:incoming>Y5</bpmn:incoming>
+      <bpmn:outgoing>Y6</bpmn:outgoing>
+      <bpmn:compensateEventDefinition id="ED_C_thr_compensate" />
+    </bpmn:intermediateThrowEvent>
+    <bpmn:sendTask id="T_ver" name="Сообщить клиенту о неудаче">
+      <bpmn:incoming>Y6</bpmn:incoming>
+      <bpmn:outgoing>Y7</bpmn:outgoing>
+    </bpmn:sendTask>
+    <bpmn:boundaryEvent id="BE_comp" name="Компенсация «Купить билет»" attachedToRef="T_bil" cancelActivity="false">
+      <bpmn:outgoing>Y8</bpmn:outgoing>
+      <bpmn:compensateEventDefinition id="ED_BE_comp_compensate" />
+    </bpmn:boundaryEvent>
+    <bpmn:userTask id="T_vozv" name="Вернуть билет (компенсация)">
+      <bpmn:incoming>Y8</bpmn:incoming>
+    </bpmn:userTask>
+    <bpmn:endEvent id="E_ok" name="Тур забронирован">
+      <bpmn:incoming>Y3</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:endEvent id="E_fail" name="Отель не забронирован, билет возвращён">
+      <bpmn:incoming>Y7</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:sequenceFlow id="Y1" sourceRef="S1" targetRef="T_bil" />
+    <bpmn:sequenceFlow id="Y2" sourceRef="T_bil" targetRef="T_otel" />
+    <bpmn:sequenceFlow id="Y3" sourceRef="T_otel" targetRef="E_ok" />
+    <bpmn:sequenceFlow id="Y4" sourceRef="BE_t" targetRef="E_ann" />
+    <bpmn:sequenceFlow id="Y5" sourceRef="BE_err" targetRef="C_thr" />
+    <bpmn:sequenceFlow id="Y6" sourceRef="C_thr" targetRef="T_ver" />
+    <bpmn:sequenceFlow id="Y7" sourceRef="T_ver" targetRef="E_fail" />
+    <bpmn:sequenceFlow id="Y8" sourceRef="BE_comp" targetRef="T_vozv" />
+  </bpmn:process>
+  <bpmn:process id="Proc_cl" name="Клиент" isExecutable="false">
+    <bpmn:startEvent id="C_s" name="Хочу тур">
+      <bpmn:outgoing>CC1</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:sendTask id="C_t" name="Оформить бронь">
+      <bpmn:incoming>CC1</bpmn:incoming>
+      <bpmn:outgoing>CC2</bpmn:outgoing>
+    </bpmn:sendTask>
+    <bpmn:sendTask id="C_p" name="Отправить новые паспортные данные">
+      <bpmn:incoming>CC2</bpmn:incoming>
+      <bpmn:outgoing>CC3</bpmn:outgoing>
+    </bpmn:sendTask>
+    <bpmn:endEvent id="C_e">
+      <bpmn:incoming>CC3</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:sequenceFlow id="CC1" sourceRef="C_s" targetRef="C_t" />
+    <bpmn:sequenceFlow id="CC2" sourceRef="C_t" targetRef="C_p" />
+    <bpmn:sequenceFlow id="CC3" sourceRef="C_p" targetRef="C_e" />
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="D">
+    <bpmndi:BPMNPlane id="P" bpmnElement="Collab">
+      <bpmndi:BPMNShape id="S_P_tur" bpmnElement="P_tur" isHorizontal="true"><dc:Bounds x="150" y="80" width="1400" height="480" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_P_cl" bpmnElement="P_cl" isHorizontal="true"><dc:Bounds x="150" y="600" width="1400" height="160" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_S1" bpmnElement="S1"><dc:Bounds x="180" y="300" width="36" height="36" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_T_bil" bpmnElement="T_bil"><dc:Bounds x="270" y="280" width="170" height="60" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_BE_t" bpmnElement="BE_t"><dc:Bounds x="330" y="345" width="36" height="36" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_E_ann" bpmnElement="E_ann"><dc:Bounds x="330" y="420" width="36" height="36" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_BE_comp" bpmnElement="BE_comp"><dc:Bounds x="430" y="345" width="36" height="36" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_T_vozv" bpmnElement="T_vozv"><dc:Bounds x="480" y="420" width="150" height="60" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_T_otel" bpmnElement="T_otel"><dc:Bounds x="500" y="280" width="160" height="60" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_BE_err" bpmnElement="BE_err"><dc:Bounds x="560" y="345" width="36" height="36" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_C_thr" bpmnElement="C_thr"><dc:Bounds x="660" y="345" width="36" height="36" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_T_ver" bpmnElement="T_ver"><dc:Bounds x="720" y="420" width="160" height="60" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_E_fail" bpmnElement="E_fail"><dc:Bounds x="920" y="432" width="36" height="36" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_E_ok" bpmnElement="E_ok"><dc:Bounds x="730" y="152" width="36" height="36" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_ESP" bpmnElement="ESP"><dc:Bounds x="950" y="120" width="520" height="140" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_ES_s" bpmnElement="ES_s"><dc:Bounds x="970" y="200" width="36" height="36" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_ES_t" bpmnElement="ES_t"><dc:Bounds x="1040" y="190" width="180" height="60" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_ES_e" bpmnElement="ES_e"><dc:Bounds x="1260" y="202" width="36" height="36" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_C_s" bpmnElement="C_s"><dc:Bounds x="200" y="650" width="36" height="36" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_C_t" bpmnElement="C_t"><dc:Bounds x="280" y="640" width="140" height="60" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_C_p" bpmnElement="C_p"><dc:Bounds x="470" y="640" width="190" height="60" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_C_e" bpmnElement="C_e"><dc:Bounds x="700" y="652" width="36" height="36" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="D_EE1" bpmnElement="EE1"><di:waypoint x="988" y="218" /><di:waypoint x="1130" y="220" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="D_EE2" bpmnElement="EE2"><di:waypoint x="1130" y="220" /><di:waypoint x="1278" y="220" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="D_Y1" bpmnElement="Y1"><di:waypoint x="198" y="318" /><di:waypoint x="355" y="310" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="D_Y2" bpmnElement="Y2"><di:waypoint x="355" y="310" /><di:waypoint x="580" y="310" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="D_Y3" bpmnElement="Y3"><di:waypoint x="580" y="310" /><di:waypoint x="748" y="170" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="D_Y4" bpmnElement="Y4"><di:waypoint x="348" y="363" /><di:waypoint x="348" y="438" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="D_Y5" bpmnElement="Y5"><di:waypoint x="578" y="363" /><di:waypoint x="678" y="363" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="D_Y6" bpmnElement="Y6"><di:waypoint x="678" y="363" /><di:waypoint x="800" y="450" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="D_Y7" bpmnElement="Y7"><di:waypoint x="800" y="450" /><di:waypoint x="938" y="450" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="D_Y8" bpmnElement="Y8"><di:waypoint x="448" y="363" /><di:waypoint x="555" y="450" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="D_CC1" bpmnElement="CC1"><di:waypoint x="218" y="668" /><di:waypoint x="350" y="670" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="D_CC2" bpmnElement="CC2"><di:waypoint x="350" y="670" /><di:waypoint x="565" y="670" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="D_CC3" bpmnElement="CC3"><di:waypoint x="565" y="670" /><di:waypoint x="718" y="670" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="D_MF1" bpmnElement="MF1"><di:waypoint x="350" y="640" /><di:waypoint x="198" y="336" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="D_MF2" bpmnElement="MF2"><di:waypoint x="565" y="640" /><di:waypoint x="988" y="236" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="D_MF3" bpmnElement="MF3"><di:waypoint x="800" y="480" /><di:waypoint x="718" y="652" /></bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>
